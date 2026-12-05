@@ -1,4 +1,19 @@
 /**
+ *
+ *	@Project: @cldmv/jsonv
+ *	@Filename: src/years/2011.mts
+ *	@Date: 2026-01-18T21:20:36-08:00 (1768800036)
+ *	@Author: Nate Corcoran <CLDMV>
+ *	@Email: <Shinrai@users.noreply.github.com>
+ *	-----
+ *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
+ *	@Last modified time: 2026-12-04T20:34:38-08:00 (1796445278)
+ *	-----
+ *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
+ *
+ */
+
+/**
  * ES2011 (JSON5) Year Module
  *
  * Exports the jsonv API configured for ES2011 (JSON5 base) features:

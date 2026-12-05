@@ -1,13 +1,13 @@
 /**
  *
  *	@Project: @cldmv/jsonv
- *	@Filename: /tests/years.test.vitest.mjs
+ *	@Filename: tests/years.test.vitest.mjs
  *	@Date: 2026-09-28T02:57:41+00:00 (1790564261)
  *	@Author: Nate Corcoran <CLDMV>
  *	@Email: <Shinrai@users.noreply.github.com>
  *	-----
  *	@Last modified by: Nate Corcoran <CLDMV> (Shinrai@users.noreply.github.com)
- *	@Last modified time: 2026-10-02T12:20:41-07:00 (1790968841)
+ *	@Last modified time: 2026-12-04T20:34:41-08:00 (1796445281)
  *	-----
  *	@Copyright: Copyright (c) 2013-2026 Catalyzed Motivation Inc. All rights reserved.
  *
