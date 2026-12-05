@@ -1,6 +1,6 @@
 {
 	"name": "@cldmv/jsonv",
-	"version": "1.2.4",
+	"version": "1.2.5",
 	"description": "Modern JSON parser extending JSON5 with ES2015-2025 features, year-based API",
 	"type": "module",
 	"main": "./dist/index.cjs",
@@ -120,8 +120,8 @@
 	"devDependencies": {
 		"@cldmv/configs": "^1.4.0",
 		"@cldmv/eslint-plugin-jsonv": "^1.0.17",
-		"@cldmv/fix-headers": "^2.2.4",
-		"@cldmv/vitest-runner": "^1.11.3",
+		"@cldmv/fix-headers": "^2.6.3",
+		"@cldmv/vitest-runner": "^1.11.6",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.1",
@@ -129,14 +129,14 @@
 		"@html-eslint/eslint-plugin": "^0.69.0",
 		"@html-eslint/parser": "^0.69.0",
 		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "^5.0.5",
+		"@vitest/coverage-v8": "^5.1.2",
 		"eslint": "^10.14.0",
 		"globals": "^17.14.0",
 		"prettier": "^3.9.10",
 		"tsup": "^9.0.0",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.72.1",
-		"vitest": "^5.0.5"
+		"vitest": "^5.1.2"
 	},
 	"overrides": {
 		"katex": ">=0.19.1 <1.0.0",
