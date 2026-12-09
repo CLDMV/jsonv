@@ -118,9 +118,9 @@
 		"!dist/**/*.map"
 	],
 	"devDependencies": {
-		"@cldmv/configs": "^1.4.0",
+		"@cldmv/configs": "^1.7.0",
 		"@cldmv/eslint-plugin-jsonv": "^1.0.17",
-		"@cldmv/fix-headers": "^2.6.3",
+		"@cldmv/fix-headers": "^2.6.4",
 		"@cldmv/vitest-runner": "^1.11.6",
 		"@eslint/css": "^2.0.1",
 		"@eslint/js": "^10.0.1",
