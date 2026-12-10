@@ -14,17 +14,17 @@ On top of the literal syntax, jsonv adds **internal references** — file-scoped
 
 ## ✨ What's New
 
-### Latest: v1.2.5 (December 2026)
+### Latest: v1.2.6 (December 2026)
 
-- **Tooling release, no library changes** — dev toolchain on `@cldmv/fix-headers` 2.6.3, `@cldmv/vitest-runner` 1.11.6 and vitest 5.1.2 with restamped file headers ([#146](https://github.com/CLDMV/jsonv/pull/146)), and the CommonJS shim synced with the package-layout template ([#144](https://github.com/CLDMV/jsonv/pull/144)). `require()` output is unchanged.
-- [View full v1.2.5 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.5.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 1.11.7, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#148](https://github.com/CLDMV/jsonv/pull/148), [#150](https://github.com/CLDMV/jsonv/pull/150), [#151](https://github.com/CLDMV/jsonv/pull/151)). The published package is unchanged.
+- [View full v1.2.6 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.6.md)
 
 ### Recent Releases
 
+- **v1.2.5** (December 2026) — tooling release with the dev toolchain bumped and the CommonJS shim synced; no library changes ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.5.md))
 - **v1.2.4** (November 2026) — CI configuration only: `dependabot.yml` takes the CLDMV/.github v4.47.0 groups; the published package is the same as v1.2.3 ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.4.md))
 - **v1.2.3** (November 2026) — the CommonJS entry is the generic CLDMV shim, with `require()` unchanged; the suite also runs against `dist/`; CI cancels superseded runs; dev toolchain on `@cldmv/vitest-runner` 1.11.3 ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.3.md))
 - **v1.2.2** (November 2026) — tooling release: tests run against `src/` through the `jsonv-dev` condition via `devCondition()`, and the type scripts are `types:check` and `types:build`; no library changes ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.2.md))
-- **v1.2.1** (November 2026) — `engines.node` is `>=18.0.0` again; the 22.22.0 toolchain floor moves to `devEngines` ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.1.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/jsonv/tree/master/docs/changelog/) folder.**
 
