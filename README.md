@@ -14,17 +14,17 @@ On top of the literal syntax, jsonv adds **internal references** — file-scoped
 
 ## ✨ What's New
 
-### Latest: v1.2.6 (December 2026)
+### Latest: v1.2.7 (December 2026)
 
-- **Dev tooling bump, no runtime change** — `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.0, plus the `mark-implemented-dev` workflow and a `cla.yml` sync ([#148](https://github.com/CLDMV/jsonv/pull/148), [#150](https://github.com/CLDMV/jsonv/pull/150), [#151](https://github.com/CLDMV/jsonv/pull/151), [#153](https://github.com/CLDMV/jsonv/pull/153)). The published package is unchanged.
-- [View full v1.2.6 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.6.md)
+- **Dev tooling bump, no runtime change** — `@cldmv/vitest-runner` 2.2.1 (it now depends on `flatted` directly instead of relying on hoisting), `@cldmv/configs` 1.7.1 and `@eslint/markdown` 9.0.0 ([#155](https://github.com/CLDMV/jsonv/pull/155), [#157](https://github.com/CLDMV/jsonv/pull/157), [#158](https://github.com/CLDMV/jsonv/pull/158)). The published package is unchanged.
+- [View full v1.2.7 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.7.md)
 
 ### Recent Releases
 
+- **v1.2.6** (December 2026) — tooling release: `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.2, plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change (#148, #150, #151, #153) ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.6.md))
 - **v1.2.5** (December 2026) — tooling release with the dev toolchain bumped and the CommonJS shim synced; no library changes ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.5.md))
 - **v1.2.4** (November 2026) — CI configuration only: `dependabot.yml` takes the CLDMV/.github v4.47.0 groups; the published package is the same as v1.2.3 ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.4.md))
 - **v1.2.3** (November 2026) — the CommonJS entry is the generic CLDMV shim, with `require()` unchanged; the suite also runs against `dist/`; CI cancels superseded runs; dev toolchain on `@cldmv/vitest-runner` 1.11.3 ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.3.md))
-- **v1.2.2** (November 2026) — tooling release: tests run against `src/` through the `jsonv-dev` condition via `devCondition()`, and the type scripts are `types:check` and `types:build`; no library changes ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.2.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/jsonv/tree/master/docs/changelog/) folder.**
 
