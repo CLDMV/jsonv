@@ -14,17 +14,17 @@ On top of the literal syntax, jsonv adds **internal references** — file-scoped
 
 ## ✨ What's New
 
-### Latest: v1.2.8 (December 2026)
+### Latest: v1.2.9 (December 2026)
 
-- **Test runner bump, no runtime change** — `@cldmv/vitest-runner` moves to 2.2.2, which passes a `--config` through to the coverage merge ([#160](https://github.com/CLDMV/jsonv/pull/160)). Dev dependency only; no runtime code changed.
-- [View full v1.2.8 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.8.md)
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#163](https://github.com/CLDMV/jsonv/pull/163), [#165](https://github.com/CLDMV/jsonv/pull/165), [#166](https://github.com/CLDMV/jsonv/pull/166), [#167](https://github.com/CLDMV/jsonv/pull/167), [#169](https://github.com/CLDMV/jsonv/pull/169)). No runtime code changed.
+- [View full v1.2.9 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.9.md)
 
 ### Recent Releases
 
+- **v1.2.8** (December 2026) — `@cldmv/vitest-runner` 2.2.2 (dev dependency only); no runtime change ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.8.md))
 - **v1.2.7** (December 2026) — `@cldmv/vitest-runner` 2.2.1 and `@cldmv/configs` 1.7.1 (dev dependencies only); no runtime change ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.7.md))
 - **v1.2.6** (December 2026) — tooling release: `@cldmv/fix-headers` 2.6.4, `@cldmv/configs` 1.7.0 and `@cldmv/vitest-runner` 2.0.2, plus the `mark-implemented-dev` workflow and a `cla.yml` sync; no runtime change (#148, #150, #151, #153) ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.6.md))
 - **v1.2.5** (December 2026) — tooling release with the dev toolchain bumped and the CommonJS shim synced; no library changes ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.5.md))
-- **v1.2.4** (November 2026) — CI configuration only: `dependabot.yml` takes the CLDMV/.github v4.47.0 groups; the published package is the same as v1.2.3 ([Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.4.md))
 
 📚 **For complete version history and detailed release notes, see the [docs/changelog/](https://github.com/CLDMV/jsonv/tree/master/docs/changelog/) folder.**
 
