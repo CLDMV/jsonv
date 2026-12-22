@@ -16,7 +16,7 @@ On top of the literal syntax, jsonv adds **internal references** — file-scoped
 
 ### Latest: v1.2.9 (December 2026)
 
-- **Dev tooling only** — `@cldmv/fix-headers` 2.8.0, `@cldmv/configs` 1.8.0 and `@cldmv/vitest-runner` 2.2.4 ([#163](https://github.com/CLDMV/jsonv/pull/163), [#165](https://github.com/CLDMV/jsonv/pull/165), [#166](https://github.com/CLDMV/jsonv/pull/166), [#167](https://github.com/CLDMV/jsonv/pull/167)). No runtime code changed.
+- **Dev tooling only** — `@cldmv/fix-headers` 2.9.0, `@cldmv/configs` 1.8.1 and `@cldmv/vitest-runner` 2.2.4 ([#163](https://github.com/CLDMV/jsonv/pull/163), [#165](https://github.com/CLDMV/jsonv/pull/165), [#166](https://github.com/CLDMV/jsonv/pull/166), [#167](https://github.com/CLDMV/jsonv/pull/167), [#169](https://github.com/CLDMV/jsonv/pull/169)). No runtime code changed.
 - [View full v1.2.9 Changelog](https://github.com/CLDMV/jsonv/blob/master/docs/changelog/v1/v1.2.9.md)
 
 ### Recent Releases
